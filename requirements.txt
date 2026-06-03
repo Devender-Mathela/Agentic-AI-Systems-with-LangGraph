@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain-groq
+langchain-community
+langchain-huggingface
+duckduckgo-search
+chromadb
+sentence-transformers
+pandas
+numpy
+matplotlib
+typing-extensions
+ipython
+jupyter
