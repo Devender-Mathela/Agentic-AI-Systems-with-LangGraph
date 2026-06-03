@@ -96,7 +96,7 @@ Final Response
 
 ---
 
-## Multi-Agent Workflow and Output
+## Multi-Agent Workflow 
 
 ![Multi-Agent Workflow](assets/multiagent_workflow.png)
 
