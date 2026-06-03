@@ -99,16 +99,25 @@ Final Response
 ## Multi-Agent Workflow and Output
 
 ![Multi-Agent Workflow](assets/multiagent_workflow.png)
+
+## Multi-Agent Output
+
 ![Multi-Agent Workflow](assets/multiagent_output.png)
 
-## Human-in-the-Loop and Output
+## Human-in-the-Loop Workflow
 
 ![Human Loop](assets/human_loop_workflow.png)
+
+## Human-in-the-Loop Output
+
 ![Human Loop](assets/human_loop_output.png)
 
-## Reflection & Self-Critique and Output
+## Reflection & Self-Critique Workflow
 
 ![Reflection Agent](assets/reflection_workflow.png)
+
+## Reflection & Self-Critique Output
+
 ![Reflection Agent](assets/reflection_output.png)
 
 
