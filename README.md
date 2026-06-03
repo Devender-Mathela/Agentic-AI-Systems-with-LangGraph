@@ -164,6 +164,6 @@ agentic-ai-langgraph/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/agentic-ai-langgraph.git
+git clone https://github.com/Devender-Mathela/Agentic-AI-Systems-with-LangGraph.git
 
-cd agentic-ai-langgraph
+cd Agentic-AI-Systems-with-LangGraph
